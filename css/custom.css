@@ -1,0 +1,209 @@
+:root {
+  --navy: #0b1f3a;
+  --navy-soft: #15365f;
+  --gold: #d8a928;
+  --gold-light: #f7edcb;
+  --cream: #fbfaf6;
+  --ink: #1d2939;
+  --muted: #5e6b7b;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+}
+
+.bg-primary {
+  background: linear-gradient(160deg, var(--navy) 0%, var(--navy-soft) 100%) !important;
+}
+
+.text-primary,
+a {
+  color: #a87800 !important;
+}
+
+.resume-section {
+  min-height: 100vh;
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
+}
+
+.resume-section-content {
+  max-width: 1050px;
+}
+
+.portfolio-intro {
+  font-size: 1.12rem;
+  line-height: 1.8;
+  max-width: 70ch;
+  color: #334155;
+}
+
+.eyebrow,
+.section-kicker {
+  margin-bottom: 0.55rem;
+  color: #8a6500;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.portfolio-photo {
+  width: min(100%, 350px);
+  filter: drop-shadow(0 18px 30px rgba(11, 31, 58, 0.16));
+}
+
+.portfolio-card {
+  background-color: #ffffff;
+  color: var(--ink);
+  border-top: 5px solid var(--gold);
+  border-radius: 0.85rem;
+  box-shadow: 0 12px 28px rgba(11, 31, 58, 0.09);
+  padding: 1.7rem;
+}
+
+.portfolio-card h3 {
+  color: var(--navy);
+  font-family: "Saira Extra Condensed", sans-serif;
+  font-size: 1.75rem;
+}
+
+.goal-card {
+  max-width: 720px;
+  background: linear-gradient(135deg, #ffffff 0%, var(--gold-light) 100%);
+}
+
+.portfolio-button {
+  background-color: var(--navy);
+  color: #ffffff !important;
+  border: 2px solid var(--navy);
+  border-radius: 999px;
+  padding: 0.75rem 1.35rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.portfolio-button:hover {
+  background-color: var(--navy-soft);
+  border-color: var(--navy-soft);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+.portfolio-button:focus-visible,
+.portfolio-link:focus-visible,
+.nav-link:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.portfolio-link {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  color: var(--navy) !important;
+  font-weight: 800;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 5px;
+}
+
+.project-icon {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+  place-items: center;
+  border-radius: 0.7rem;
+  background-color: var(--gold-light);
+  color: var(--navy);
+  font-size: 1.35rem;
+}
+
+.education-panel {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 850px;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-left: 6px solid var(--navy);
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 28px rgba(11, 31, 58, 0.08);
+}
+
+.year-badge {
+  min-width: 120px;
+  padding: 1rem;
+  background-color: var(--navy);
+  color: #ffffff;
+  border-radius: 0.7rem;
+  text-align: center;
+}
+
+.year-badge strong {
+  color: var(--gold);
+  font-size: 1.6rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 900px;
+}
+
+.skill-item {
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #d9e0e8;
+  border-radius: 0.7rem;
+}
+
+.skill-name {
+  display: block;
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.skill-level {
+  display: inline-block;
+  margin: 0.35rem 0 0.65rem;
+  padding: 0.18rem 0.65rem;
+  background-color: var(--gold-light);
+  color: #654a00;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.skill-item p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.contact-copy {
+  max-width: 52ch;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 767.98px) {
+  .resume-section {
+    min-height: auto;
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
